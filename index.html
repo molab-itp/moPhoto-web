@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>moPhoto</title>
+    <style>
+      :root { color-scheme: light dark; --tint: light-dark(#0066d6, #409cff); }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; min-height: 100vh; padding: 32px;
+        display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      }
+      h1 { margin: 0; font-size: 28px; }
+      .apps { display: flex; flex-direction: column; gap: 12px; width: 100%; max-width: 380px; }
+      .apps a {
+        display: flex; align-items: center; gap: 14px; padding: 12px 16px;
+        border: 1.5px solid var(--tint); border-radius: 12px; color: var(--tint); text-decoration: none;
+      }
+      .apps a:hover { background: rgba(0, 122, 255, 0.1); }
+      .apps img { width: 64px; height: 64px; flex: none; }
+      .name { display: block; font-weight: 600; }
+      .desc { display: block; margin-top: 2px; font-size: 13px; color: light-dark(#636368, #a1a1a8); }
+    </style>
+  </head>
+  <body>
+    <h1>moPhoto</h1>
+    <!-- One link per app that .github/workflows/deploy-pages.yml publishes. -->
+    <div class="apps">
+      <a href="moPhotoViewer/web/">
+        <img src="moPhotoViewer/web/favicon.png" alt="" />
+        <span>
+          <span class="name">moPhotoViewer</span>
+          <span class="desc">Browse the cloud copy of a moPhotoStore library. Needs a key.</span>
+        </span>
+      </a>
+    </div>
+  </body>
+</html>
